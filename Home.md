@@ -1,4 +1,4 @@
-### What versions of CockroachDB can I use with each version of Django?
+## What versions of CockroachDB can I use with each version of Django?
 
 Generally, support for new releases of CockroachDB will be added to each version of Django/django-cockroachdb back to the last Django long-term support release, designated by X.2.x.
 
@@ -9,8 +9,14 @@ For example, since CockroachDB 21.1 is due in mid-April, following Django 3.2.x 
 | 4.1.x  | 21.2, 22.1                        |
 | 4.0.x  | 21.1, 21.2, 22.1                  |
 | 3.2.x  | 20.2, 21.1 (3.2.1), 21.2 (3.2.2)  |
+
+The numbers in parenthesis indicate the django-cockroachdb release in which support for that CockroachDB version was added.
+
+### Unsupported previous releases
+
+| Django | CockroachDB versions              |
+| ------ | --------------------------------- |
 | 3.1.x  | 20.1, 20.2 (3.1.2)                |
 | 3.0.x  | 19.2, 20.1 (2.2.1), 20.2 (2.2.3)  |
 | 2.2.x  | 19.2, 20.1 (2.2.1), 20.2 (2.2.3)  |
 
-The numbers in parenthesis indicate the django-cockroachdb release in which support for that CockroachDB version was added.
