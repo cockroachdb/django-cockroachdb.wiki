@@ -4,11 +4,11 @@ Generally, support for new releases of CockroachDB will be added to each version
 
 For example, since CockroachDB 21.1 is due in mid-April, following Django 3.2.x LTS in early April, support for CockroachDB 21.1 won't be added to older versions of Django. Support for new versions of CockroachDB will be added to Django 3.2.x until Django's next LTS, 4.2.x, is released.
 
-| Django | CockroachDB versions              |
-| ------ | --------------------------------- |
-| 4.1.x  | 21.2, 22.1                        |
-| 4.0.x  | 21.1, 21.2, 22.1                  |
-| 3.2.x  | 20.2, 21.1 (3.2.1), 21.2 (3.2.2)  |
+| Django | CockroachDB versions                                  |
+| ------ | ----------------------------------------------------- |
+| 4.1.x  | 21.2, 22.1, 22.2 (4.1.1)                              |
+| 4.0.x  | 21.1, 21.2, 22.1, 22.2 (4.0.2)                       |
+| 3.2.x  | 20.2, 21.1 (3.2.1), 21.2 (3.2.2), 22.1, 22.2 (3.2.4)  |
 
 The numbers in parenthesis indicate the django-cockroachdb release in which support for that CockroachDB version was added.
 
