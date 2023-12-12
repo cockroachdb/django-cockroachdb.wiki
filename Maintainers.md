@@ -6,5 +6,5 @@ Release instructions:
 3. `git clean -dfx`
 4. `python setup.py sdist`
 5. `python setup.py bdist_wheel`
-6. `twine upload -s dist/*`
+6. `twine upload dist/*`
 7. `git push origin --tags`
