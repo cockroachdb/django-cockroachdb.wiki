@@ -6,6 +6,7 @@ For example, since CockroachDB 21.1 is due in mid-April, following Django 3.2.x 
 
 | Django | CockroachDB versions                                  |
 | ------ | ----------------------------------------------------- |
+| 5.1.x  | 23.1, 23.2, 24.1                                      |
 | 5.0.x  | 22.2, 23.1, 23.2, 24.1                                |
 | 4.2.x  | 22.1, 22.2, 23.1, 23.2, 24.1                          |
 
