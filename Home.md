@@ -6,9 +6,9 @@ For example, since CockroachDB 21.1 is due in mid-April, following Django 3.2.x 
 
 | Django | CockroachDB versions              |
 | ------ | --------------------------------- |
-| 6.1.x  | 24.3, 25.2, 25.3, 25.4, 26.1, 26.2 |
-| 6.0.x  | 24.1, 24.3, 25.2, 25.3, 25.4, 26.1, 26.2 |
-| 5.2.x  | 23.2, 24.1, 24.3, 25.2, 25.3, 25.4, 26.1, 26.2|
+| 6.1.x  | 24.3, 25.2, 25.3, 25.4, 26.1, 26.2, 26.3 |
+| 6.0.x  | 24.1, 24.3, 25.2, 25.3, 25.4, 26.1, 26.2, 26.3 (6.1.1) |
+| 5.2.x  | 23.2, 24.1, 24.3, 25.2, 25.3, 25.4, 26.1, 26.2, 26.3 (5.1.2) |
 
 The numbers in parenthesis indicate the django-cockroachdb release in which support for that CockroachDB version was added.
 
